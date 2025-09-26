@@ -1,0 +1,30 @@
+torch==2.4.0+cu118
+torchvision==0.19.0+cu118
+--extra-index-url https://download.pytorch.org/whl/cu118
+
+gradio==4.44.1
+gradio-litmodel3d==0.0.1
+imageio
+imageio-ffmpeg
+easydict
+rembg
+onnxruntime-gpu
+plyfile
+trimesh[easy]
+pyvista
+pymeshfix
+python-igraph
+safetensors
+ninja
+spconv-cu118
+xformers==0.0.27.post2
+flash-attn==2.3.6
+
+# Git dependencies
+git+https://github.com/NVlabs/nvdiffrast.git
+git+https://github.com/autonomousvision/mip-splatting.git#subdirectory=submodules/diff-gaussian-rasterization
+git+https://github.com/SarahWeiii/diso.git
+git+https://github.com/EasternJournalist/utils3d.git
+
+# Kaolin (try multiple options)
+kaolin @ https://nvidia-kaolin.s3.us-east-2.amazonaws.com/torch-2.4.0_cu118/kaolin-0.16.0-cp310-cp310-linux_x86_64.whl
